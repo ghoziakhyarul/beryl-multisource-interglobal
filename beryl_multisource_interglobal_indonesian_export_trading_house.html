@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beryl Multisource Interglobal | Indonesian Commodities & Craftsmanship Export</title>
+    
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            bg: '#FAF9F6',
+                            forest: '#1B4332',
+                            forestDark: '#102A1E',
+                            forestLight: '#2D6A4F',
+                            terracotta: '#C88A4B',
+                            terracottaDark: '#A86E34',
+                            slate: '#475569',
+                            border: '#E6E2D8',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF9F6;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1B4332;
+            border-radius: 4px;
+        }
+        .hero-bg {
+            background-image: linear-gradient(105deg, rgba(16, 42, 30, 0.94) 0%, rgba(27, 67, 50, 0.86) 55%, rgba(27, 67, 50, 0.72) 100%), url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-brand-bg text-brand-slate antialiased selection:bg-brand-forest selection:text-white">
+
+    <!-- Top Trade Utility Bar -->
+    <div class="bg-brand-forestDark text-stone-200 text-xs py-2.5 px-4 border-b border-brand-forest">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center flex-wrap justify-center sm:justify-start gap-x-4 gap-y-1">
+                <span class="inline-flex items-center gap-1.5 font-medium text-white">
+                    <i data-lucide="shield-check" class="w-3.5 h-3.5 text-brand-terracotta"></i>
+                    BERYL MULTISOURCE INTERGLOBAL (PT BMI)
+                </span>
+                <span class="hidden md:inline text-emerald-700">|</span>
+                <span class="inline-flex items-center gap-1.5">
+                    <i data-lucide="ship" class="w-3.5 h-3.5 text-brand-terracotta"></i>
+                    Loading Ports: Tanjung Priok (IDJKT) &amp; Tanjung Perak (IDSUB)
+                </span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="mailto:export@berylmultisource.com" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+                    <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-terracotta"></i>
+                    export@berylmultisource.com
+                </a>
+                <span class="bg-brand-forest px-2.5 py-0.5 rounded text-emerald-300 font-semibold">UTC+7</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Top Navbar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-brand-border shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Prominent Brand Identity with Custom SVG Beryl Crystal/Globe Emblem -->
+                <a href="#" class="flex items-center gap-3.5 group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-forest flex items-center justify-center shadow-md group-hover:bg-brand-forestDark transition-colors shrink-0">
+                        <!-- Custom Geometric Beryl Hexagonal Crystal + Meridian Globe SVG -->
+                        <svg class="w-8 h-8" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <polygon points="20,3 35,11.5 35,28.5 20,37 5,28.5 5,11.5" stroke="#C88A4B" stroke-width="2.2" fill="#102A1E"/>
+                            <polygon points="20,8 30,14 30,26 20,32 10,26 10,14" stroke="#6EE7B7" stroke-width="1.3" stroke-opacity="0.75"/>
+                            <ellipse cx="20" cy="20" rx="6" ry="12" stroke="#FAF9F6" stroke-width="1.2" stroke-opacity="0.85"/>
+                            <line x1="8" y1="20" x2="32" y2="20" stroke="#C88A4B" stroke-width="1.3"/>
+                            <circle cx="20" cy="20" r="2.5" fill="#C88A4B"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-base sm:text-lg lg:text-xl tracking-tight text-brand-forestDark block leading-tight">
+                            BERYL MULTISOURCE INTERGLOBAL
+                        </span>
+                        <span class="text-[10px] sm:text-[11px] font-bold tracking-[0.22em] text-brand-terracotta uppercase block mt-0.5">
+                            Indonesia Export Trading House
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-8 text-sm font-semibold text-slate-700">
+                    <a href="#products" class="hover:text-brand-forest transition-colors">Products</a>
+                    <a href="#standards" class="hover:text-brand-forest transition-colors">Export Standards</a>
+                    <a href="#about" class="hover:text-brand-forest transition-colors">About BMI</a>
+                    <a href="#rfq" class="hover:text-brand-forest transition-colors">Contact / RFQ</a>
+                </nav>
+
+                <!-- Primary CTA & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#rfq" class="bg-brand-forest hover:bg-brand-forestLight text-white text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2.5 sm:py-3 rounded-xl shadow-sm transition-all inline-flex items-center gap-2">
+                        <span>Request Quotation</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                    </a>
+                    <button id="mobile-menu-btn" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-stone-100 focus:outline-none" aria-label="Open Navigation">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-brand-border px-4 pt-3 pb-5 space-y-1.5 shadow-lg">
+            <a href="#products" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-800 hover:bg-brand-bg">Products (6 Core Lines)</a>
+            <a href="#standards" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-800 hover:bg-brand-bg">Export Standards &amp; Incoterms</a>
+            <a href="#about" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-800 hover:bg-brand-bg">About Beryl Multisource Interglobal</a>
+            <a href="#rfq" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-brand-forest bg-emerald-50">Contact / Request Quotation</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg text-white py-20 lg:py-28 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-4xl">
+                <!-- Official Partner Badge -->
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-4 py-1.5 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-brand-terracotta animate-pulse"></span>
+                    <span class="text-[11px] sm:text-xs font-bold tracking-widest uppercase text-stone-100">
+                        OFFICIAL INDONESIAN EXPORT PARTNER &bull; BERYL MULTISOURCE INTERGLOBAL
+                    </span>
+                </div>
+
+                <!-- Main H1 Headline -->
+                <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6 text-white">
+                    Beryl Multisource Interglobal &mdash; <span class="text-brand-terracotta italic">Trusted Source</span> for Indonesian Commodities &amp; Craftsmanship
+                </h1>
+
+                <!-- Subheadline -->
+                <p class="text-base sm:text-xl text-stone-200 mb-9 leading-relaxed max-w-3xl font-normal">
+                    Direct farm-to-port and artisan-to-retail sourcing from Indonesia. We deliver rigorously graded specialty coffee, rice flour, organic aren palm sugar, pure cocoa powder, fresh banana leaves, and handwoven bamboo &amp; rattan crafts with seamless global container and air freight logistics.
+                </p>
+
+                <!-- Dual CTAs -->
+                <div class="flex flex-col sm:flex-row gap-4 mb-14">
+                    <a href="#products" class="bg-brand-terracotta hover:bg-brand-terracottaDark text-white font-bold px-7 py-4 rounded-xl shadow-lg transition-all inline-flex items-center justify-center gap-2.5 text-sm sm:text-base">
+                        <i data-lucide="layers" class="w-5 h-5"></i>
+                        <span>Explore 6 Export Lines</span>
+                    </a>
+                    <a href="#rfq" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 text-white font-bold px-7 py-4 rounded-xl transition-all inline-flex items-center justify-center gap-2.5 text-sm sm:text-base">
+                        <i data-lucide="file-spreadsheet" class="w-5 h-5 text-brand-terracotta"></i>
+                        <span>Request FOB / CIF Quote</span>
+                    </a>
+                </div>
+
+                <!-- Key Metrics Bar -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 pt-8 border-t border-white/15">
+                    <div class="bg-white/5 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-white">6 Core</p>
+                        <p class="text-xs text-stone-300 mt-1 font-medium">Export Product Lines</p>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-emerald-300">100% QC</p>
+                        <p class="text-xs text-stone-300 mt-1 font-medium">Export-Grade Inspection</p>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-brand-terracotta">FOB &amp; CIF</p>
+                        <p class="text-xs text-stone-300 mt-1 font-medium">Worldwide Sea &amp; Air Freight</p>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-white">Direct</p>
+                        <p class="text-xs text-stone-300 mt-1 font-medium">Farmer &amp; Artisan Network</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Product Showcase (All 6 Commodities) -->
+    <section id="products" class="py-20 lg:py-24 bg-brand-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-brand-terracotta font-bold text-xs uppercase tracking-[0.2em] block mb-2">
+                    BERYL MULTISOURCE INTERGLOBAL CATALOG
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-forestDark mb-4">
+                    Our 6 Core Indonesian Export Commodities
+                </h2>
+                <p class="text-brand-slate text-sm sm:text-base leading-relaxed">
+                    Filter by product line below. Inspect HS Codes, moisture standards, and MOQs, or click <strong>"View Full Export Specs"</strong> for detailed laboratory parameters and container loading capacities.
+                </p>
+            </div>
+
+            <!-- Interactive Filter Tabs -->
+            <div class="flex flex-wrap justify-center gap-2.5 mb-12" id="filter-tabs">
+                <button data-filter="all" class="filter-btn bg-brand-forest text-white px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold shadow-sm transition-all">
+                    All (6)
+                </button>
+                <button data-filter="agri-food" class="filter-btn bg-white text-slate-700 hover:bg-stone-100 border border-brand-border px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all">
+                    Agri-Food
+                </button>
+                <button data-filter="sweeteners-cocoa" class="filter-btn bg-white text-slate-700 hover:bg-stone-100 border border-brand-border px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all">
+                    Natural Sweeteners &amp; Cocoa
+                </button>
+                <button data-filter="fresh-produce" class="filter-btn bg-white text-slate-700 hover:bg-stone-100 border border-brand-border px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all">
+                    Fresh Produce
+                </button>
+                <button data-filter="handicrafts" class="filter-btn bg-white text-slate-700 hover:bg-stone-100 border border-brand-border px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all">
+                    Artisan Handicrafts
+                </button>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div id="product-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Dynamically rendered via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Beryl Multisource Interglobal & Export Compliance -->
+    <section id="about" class="py-20 lg:py-24 bg-white border-y border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Company Profile Split -->
+            <div class="grid lg:grid-cols-12 gap-12 items-center mb-20">
+                <div class="lg:col-span-6">
+                    <div class="inline-flex items-center gap-2 text-brand-terracotta font-bold text-xs uppercase tracking-widest mb-3">
+                        <i data-lucide="building-2" class="w-4 h-4"></i>
+                        <span>COMPANY PROFILE &bull; BERYL MULTISOURCE INTERGLOBAL</span>
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-forestDark mb-6 leading-tight">
+                        Your Single-Window Export Partner for Indonesian Agricultural &amp; Artisan Excellence
+                    </h2>
+                    <p class="text-brand-slate leading-relaxed mb-4">
+                        <strong>Beryl Multisource Interglobal (BMI)</strong> is a dedicated Indonesian multi-commodity export trading company established to bridge vetted smallholder farming cooperatives and master craft communities directly with international importers, food manufacturers, and retail distributors.
+                    </p>
+                    <p class="text-brand-slate leading-relaxed mb-6">
+                        Operating across key agricultural and craft hubs in Java, Sumatra, and Sulawesi, <strong>Beryl Multisource Interglobal</strong> eliminates supply chain fragmentation by enforcing unified pre-shipment quality control, moisture &amp; mesh laboratory verification, export-grade packaging, and full customs documentation.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-2xl bg-brand-bg border border-brand-border">
+                            <div class="flex items-center gap-2.5 text-brand-forest font-bold text-sm mb-1.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-terracotta"></i>
+                                <span>Mixed-Container Consolidation</span>
+                            </div>
+                            <p class="text-xs text-brand-slate leading-relaxed">
+                                Combine multiple BMI commodities (e.g., palm sugar, cocoa powder, and rice flour) in one LCL or 20ft FCL shipment.
+                            </p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-brand-bg border border-brand-border">
+                            <div class="flex items-center gap-2.5 text-brand-forest font-bold text-sm mb-1.5">
+                                <i data-lucide="package-check" class="w-4 h-4 text-brand-terracotta"></i>
+                                <span>Bulk &amp; Private Label OEM</span>
+                            </div>
+                            <p class="text-xs text-brand-slate leading-relaxed">
+                                Available in 25kg–60kg industrial export sacks or custom retail pouches/cartons bearing your brand.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6">
+                    <div class="relative">
+                        <div class="grid grid-cols-2 gap-4">
+                            <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=800&q=80"
+                                 onerror="this.src='https://placehold.co/600x450/1B4332/FAF9F6?text=BMI+Coffee+Sourcing'"
+                                 alt="Indonesian Coffee Sourcing by Beryl Multisource Interglobal"
+                                 class="rounded-2xl shadow-md w-full h-64 object-cover border border-brand-border">
+                            <img src="https://images.unsplash.com/photo-1595408076683-5d0c636b09f5?auto=format&fit=crop&w=800&q=80"
+                                 onerror="this.src='https://placehold.co/600x450/C88A4B/FFFFFF?text=BMI+Bamboo+%26+Rattan'"
+                                 alt="Handwoven Bamboo and Rattan Crafts"
+                                 class="rounded-2xl shadow-md w-full h-64 object-cover mt-8 border border-brand-border">
+                        </div>
+                        <!-- Floating Brand Verification Badge -->
+                        <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:left-6 bg-brand-forestDark text-white px-5 py-3.5 rounded-2xl shadow-xl border border-brand-forest flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-xl bg-brand-terracotta/20 text-brand-terracotta flex items-center justify-center shrink-0">
+                                <i data-lucide="award" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold tracking-wide uppercase text-white">Beryl Multisource Interglobal</p>
+                                <p class="text-[11px] text-emerald-300">Verified Indonesian Exporter &bull; NIB &amp; PEB Registered</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 Export Compliance Pillars & Incoterms -->
+            <div id="standards" class="pt-12 border-t border-brand-border">
+                <div class="flex flex-col lg:flex-row justify-between items-start lg:items-end mb-10 gap-4">
+                    <div>
+                        <span class="text-brand-terracotta font-bold text-xs uppercase tracking-[0.2em] block mb-2">
+                            INTERNATIONAL TRADE COMPLIANCE
+                        </span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-brand-forestDark">
+                            4 Export Compliance Pillars &amp; Global Shipping Terms
+                        </h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-brand-bg border border-brand-border text-brand-forestDark text-xs font-bold px-3 py-1.5 rounded-lg">EXW Warehouse</span>
+                        <span class="bg-brand-forest text-white text-xs font-bold px-3 py-1.5 rounded-lg">FOB Tanjung Priok (IDJKT)</span>
+                        <span class="bg-brand-forest text-white text-xs font-bold px-3 py-1.5 rounded-lg">FOB Tanjung Perak (IDSUB)</span>
+                        <span class="bg-brand-bg border border-brand-border text-brand-forestDark text-xs font-bold px-3 py-1.5 rounded-lg">CIF Destination Port</span>
+                    </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Pillar 1 -->
+                    <div class="bg-brand-bg p-6 rounded-2xl border border-brand-border hover:border-brand-forest/40 transition-colors">
+                        <div class="w-11 h-11 rounded-xl bg-brand-forest text-white flex items-center justify-center mb-4">
+                            <i data-lucide="sprout" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-bold text-brand-forestDark text-base mb-2">1. Phytosanitary &amp; Quarantine</h4>
+                        <p class="text-xs text-brand-slate leading-relaxed">
+                            Official Phytosanitary Certificate issued by the Indonesian Agricultural Quarantine Agency for coffee beans, fresh/frozen banana leaves, and plant commodities.
+                        </p>
+                    </div>
+
+                    <!-- Pillar 2 -->
+                    <div class="bg-brand-bg p-6 rounded-2xl border border-brand-border hover:border-brand-forest/40 transition-colors">
+                        <div class="w-11 h-11 rounded-xl bg-brand-terracotta text-white flex items-center justify-center mb-4">
+                            <i data-lucide="flask-conical" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-bold text-brand-forestDark text-base mb-2">2. COA &amp; Halal Certification</h4>
+                        <p class="text-xs text-brand-slate leading-relaxed">
+                            Batch-specific Certificate of Analysis (moisture, mesh, fat %, microbiology) plus Halal certification for aren palm sugar, cocoa powder, and rice flour.
+                        </p>
+                    </div>
+
+                    <!-- Pillar 3 -->
+                    <div class="bg-brand-bg p-6 rounded-2xl border border-brand-border hover:border-brand-forest/40 transition-colors">
+                        <div class="w-11 h-11 rounded-xl bg-brand-forest text-white flex items-center justify-center mb-4">
+                            <i data-lucide="shield-alert" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-bold text-brand-forestDark text-base mb-2">3. ISPM-15 Fumigation</h4>
+                        <p class="text-xs text-brand-slate leading-relaxed">
+                            Certified pest-free fumigation treatment and heat-treated pallets specifically enforced for handwoven bamboo tampah and rattan handicrafts.
+                        </p>
+                    </div>
+
+                    <!-- Pillar 4 -->
+                    <div class="bg-brand-bg p-6 rounded-2xl border border-brand-border hover:border-brand-forest/40 transition-colors">
+                        <div class="w-11 h-11 rounded-xl bg-brand-terracotta text-white flex items-center justify-center mb-4">
+                            <i data-lucide="globe-2" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-bold text-brand-forestDark text-base mb-2">4. Certificate of Origin (COO)</h4>
+                        <p class="text-xs text-brand-slate leading-relaxed">
+                            Issuance of COO Form E (China), Form D (ASEAN), IJ-EPA (Japan), AKFTA (Korea), or Non-Preferential COO to optimize import duty rates.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Request for Quotation (RFQ) & Export Desk -->
+    <section id="rfq" class="py-20 lg:py-24 bg-brand-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl border border-brand-border overflow-hidden">
+                <div class="grid lg:grid-cols-12">
+                    
+                    <!-- Left Export Desk Contact Panel -->
+                    <div class="lg:col-span-5 bg-brand-forestDark text-white p-8 sm:p-12 flex flex-col justify-between">
+                        <div>
+                            <div class="inline-flex items-center gap-2 bg-white/10 px-3 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase text-brand-terracotta mb-4">
+                                <span>BERYL MULTISOURCE INTERGLOBAL</span>
+                            </div>
+                            <h2 class="font-serif text-3xl font-bold mb-4 text-white">
+                                International Export Desk &amp; RFQ Portal
+                            </h2>
+                            <p class="text-stone-300 text-sm leading-relaxed mb-8">
+                                Request an official FOB/CIF quotation, laboratory Certificate of Analysis (COA), or physical courier samples from <strong>Beryl Multisource Interglobal</strong>. Our trade specialists respond within 24 hours.
+                            </p>
+
+                            <div class="space-y-5 text-sm">
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-xl bg-brand-forest flex items-center justify-center shrink-0 text-brand-terracotta">
+                                        <i data-lucide="map-pin" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white">Jakarta &amp; East Java Export Operations</p>
+                                        <p class="text-stone-300 text-xs mt-0.5 leading-relaxed">
+                                            Beryl Multisource Interglobal &mdash; Tanjung Priok Logistics Corridor, North Jakarta &amp; Surabaya Consolidation Hub, Indonesia
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-xl bg-brand-forest flex items-center justify-center shrink-0 text-brand-terracotta">
+                                        <i data-lucide="mail" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white">Official Export Desk Email</p>
+                                        <p class="text-stone-300 text-xs mt-0.5">export@berylmultisource.com</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-xl bg-brand-forest flex items-center justify-center shrink-0 text-brand-terracotta">
+                                        <i data-lucide="clock" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white">Trade Desk Hours &amp; Payment Terms</p>
+                                        <p class="text-stone-300 text-xs mt-0.5">Mon&ndash;Sat: 08:00 &ndash; 18:00 WIB (UTC+7) &bull; Payment: T/T or Irrevocable L/C</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-10 pt-6 border-t border-brand-forest">
+                            <p class="text-xs text-stone-300 mb-3">Direct WhatsApp line to BMI Export Sales Manager:</p>
+                            <a href="https://wa.me/6281234567890?text=Hello%20Beryl%20Multisource%20Interglobal,%20I%20would%20like%20to%20request%20an%20export%20quotation." target="_blank" rel="noopener noreferrer" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 transition-colors text-sm shadow-md">
+                                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                <span>Chat via WhatsApp Export Desk</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right RFQ Interactive Form -->
+                    <div class="lg:col-span-7 p-8 sm:p-12">
+                        <form id="rfq-form" class="space-y-5">
+                            <div class="border-b border-brand-border pb-4 mb-2">
+                                <h3 class="font-serif text-2xl font-bold text-brand-forestDark">Generate Official Quotation Request</h3>
+                                <p class="text-xs text-brand-slate mt-1">Complete your target specifications below to generate an instant Beryl Multisource Interglobal RFQ reference.</p>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="rfq-commodity" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Select Commodity *</label>
+                                    <select id="rfq-commodity" required class="w-full px-4 py-3 rounded-xl border border-brand-border bg-brand-bg focus:bg-white focus:ring-2 focus:ring-brand-forest focus:outline-none text-sm font-medium text-slate-800">
+                                        <option value="Indonesian Specialty Coffee Beans (Arabica & Robusta) - HS 0901.11">Indonesian Specialty Coffee Beans (HS 0901.11)</option>
+                                        <option value="Premium White & Glutinous Rice Flour - HS 1102.90">Premium White &amp; Glutinous Rice Flour (HS 1102.90)</option>
+                                        <option value="Handwoven Bamboo Tampah & Rattan Handicrafts - HS 4602.11">Handwoven Bamboo Tampah &amp; Rattan Crafts (HS 4602.11)</option>
+                                        <option value="Organic Coconut & Arenga Palm Sugar - HS 1702.90">Organic Coconut &amp; Arenga Palm Sugar (HS 1702.90)</option>
+                                        <option value="Pure Indonesian Cocoa Powder (Natural & Alkalized) - HS 1805.00">Pure Indonesian Cocoa Powder (HS 1805.00)</option>
+                                        <option value="Fresh & Frozen Export-Grade Banana Leaves - HS 1404.90">Fresh &amp; Frozen Export-Grade Banana Leaves (HS 1404.90)</option>
+                                        <option value="Multi-Commodity Consolidated Shipment (BMI Mix)">Multi-Commodity Consolidated Shipment</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="rfq-load" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Quantity / Container Load *</label>
+                                    <select id="rfq-load" required class="w-full px-4 py-3 rounded-xl border border-brand-border bg-brand-bg focus:bg-white focus:ring-2 focus:ring-brand-forest focus:outline-none text-sm font-medium text-slate-800">
+                                        <option value="20ft FCL (Full Container Load)">20ft FCL (Full Container Load)</option>
+                                        <option value="40ft FCL / 40ft High Cube">40ft FCL / 40ft High Cube</option>
+                                        <option value="LCL (Less than Container Load - 1 to 10 MT)">LCL (Less than Container Load)</option>
+                                        <option value="Air Cargo Sample (5kg - 50kg DHL/FedEx)">Air Cargo Sample (Courier)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="rfq-incoterms" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Preferred Incoterms *</label>
+                                    <select id="rfq-incoterms" required class="w-full px-4 py-3 rounded-xl border border-brand-border bg-brand-bg focus:bg-white focus:ring-2 focus:ring-brand-forest focus:outline-none text-sm font-medium text-slate-800">
+                                        <option value="FOB (Tanjung Priok / Tanjung Perak)">FOB (Tanjung Priok / Tanjung Perak)</option>
+                                        <option value="CIF (Cost, Insurance & Freight to Port)">CIF (Cost, Insurance &amp; Freight)</option>
+                                        <option value="EXW (Ex-Works Indonesia Warehouse)">EXW (Ex-Works Warehouse)</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="rfq-port" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Destination Port &amp; Country *</label>
+                                    <input type="text" id="rfq-port" required placeholder="e.g., Port of Rotterdam, Netherlands" class="w-full px-4 py-3 rounded-xl border border-brand-border bg-brand-bg focus:bg-white focus:ring-2 focus:ring-brand-forest focus:outline-none text-sm text-slate-800">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="rfq-company" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Buyer Company Name *</label>
+                                    <input type="text" id="rfq-company" required placeholder="e.g., Global Foods Import GmbH" class="w-full px-4 py-3 rounded-xl border border-brand-border bg-brand-bg focus:bg-white focus:ring-2 focus:ring-brand-forest focus:outline-none text-sm text-slate-800">
+                                </div>
+
+                                <div>
+                                    <label for="rfq-contact" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Corporate Email / WhatsApp *</label>
+                                    <input type="text" id="rfq-contact" required placeholder="procurement@company.com / +1 555..." class="w-full px-4 py-3 rounded-xl border border-brand-border bg-brand-bg focus:bg-white focus:ring-2 focus:ring-brand-forest focus:outline-none text-sm text-slate-800">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="rfq-notes" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Additional Grade, Packaging, or Certification Notes</label>
+                                <textarea id="rfq-notes" rows="2" placeholder="Specify mesh size, moisture tolerance, private label bag size, or required certificates (COA, Halal, Form E)..." class="w-full px-4 py-3 rounded-xl border border-brand-border bg-brand-bg focus:bg-white focus:ring-2 focus:ring-brand-forest focus:outline-none text-sm text-slate-800"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-brand-forest hover:bg-brand-forestDark text-white font-bold py-4 px-6 rounded-xl shadow-md transition-all flex items-center justify-center gap-2 text-sm sm:text-base">
+                                <i data-lucide="file-check-2" class="w-5 h-5 text-brand-terracotta"></i>
+                                <span>Generate Official BMI Quote Request</span>
+                            </button>
+                        </form>
+
+                        <!-- Official Instant RFQ Summary Receipt Card (Hidden until submit) -->
+                        <div id="rfq-receipt" class="hidden">
+                            <div class="rounded-2xl border-2 border-brand-forest bg-brand-bg p-6 sm:p-8 shadow-inner">
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-brand-border">
+                                    <div>
+                                        <span class="text-[11px] font-bold uppercase tracking-widest text-brand-terracotta block">OFFICIAL RFQ RECEIPT</span>
+                                        <h4 class="font-serif text-xl font-bold text-brand-forestDark">BERYL MULTISOURCE INTERGLOBAL</h4>
+                                    </div>
+                                    <div class="bg-brand-forest text-white px-3.5 py-1.5 rounded-lg text-xs font-mono font-bold self-start sm:self-auto">
+                                        REF: <span id="receipt-ref-id">BMI-EXP-2026-8492</span>
+                                    </div>
+                                </div>
+
+                                <div class="grid sm:grid-cols-2 gap-4 py-5 text-xs">
+                                    <div>
+                                        <span class="text-slate-500 font-semibold block">Buyer Company:</span>
+                                        <span id="receipt-company" class="font-bold text-slate-900 text-sm"></span>
+                                    </div>
+                                    <div>
+                                        <span class="text-slate-500 font-semibold block">Contact Email / WhatsApp:</span>
+                                        <span id="receipt-contact" class="font-bold text-slate-900 text-sm"></span>
+                                    </div>
+                                    <div class="sm:col-span-2">
+                                        <span class="text-slate-500 font-semibold block">Selected Commodity:</span>
+                                        <span id="receipt-commodity" class="font-bold text-brand-forest text-sm"></span>
+                                    </div>
+                                    <div>
+                                        <span class="text-slate-500 font-semibold block">Container / Quantity Load:</span>
+                                        <span id="receipt-load" class="font-bold text-slate-900"></span>
+                                    </div>
+                                    <div>
+                                        <span class="text-slate-500 font-semibold block">Incoterms &amp; Destination:</span>
+                                        <span id="receipt-terms" class="font-bold text-slate-900"></span>
+                                    </div>
+                                </div>
+
+                                <div class="bg-white p-4 rounded-xl border border-brand-border text-xs text-brand-slate mb-5">
+                                    Your quotation request has been registered with the <strong>Beryl Multisource Interglobal</strong> Export Desk. For immediate priority handling, send this formatted RFQ directly to our WhatsApp Export Desk below.
+                                </div>
+
+                                <div class="flex flex-col sm:flex-row gap-3">
+                                    <a id="whatsapp-dispatch-btn" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-5 rounded-xl flex items-center justify-center gap-2 text-sm shadow-md transition-colors">
+                                        <i data-lucide="send" class="w-4 h-4"></i>
+                                        <span>Send via WhatsApp Export Desk</span>
+                                    </a>
+                                    <button type="button" onclick="resetRfqForm()" class="px-5 py-3.5 rounded-xl border border-brand-border bg-white hover:bg-stone-100 text-slate-700 font-bold text-xs uppercase tracking-wider transition-colors">
+                                        New Inquiry
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-forestDark text-stone-300 pt-16 pb-10 border-t border-brand-forest">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-12 gap-10 pb-12 border-b border-brand-forest">
+                <!-- Company Identity Column -->
+                <div class="md:col-span-5">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-brand-forest flex items-center justify-center border border-brand-terracotta/40">
+                            <svg class="w-6 h-6" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <polygon points="20,3 35,11.5 35,28.5 20,37 5,28.5 5,11.5" stroke="#C88A4B" stroke-width="2.5" fill="#102A1E"/>
+                                <circle cx="20" cy="20" r="3" fill="#C88A4B"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="font-serif font-bold text-lg text-white block leading-tight">
+                                BERYL MULTISOURCE INTERGLOBAL
+                            </span>
+                            <span class="text-[10px] font-bold tracking-[0.2em] text-brand-terracotta uppercase">
+                                Indonesia Export Trading House
+                            </span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-stone-300/90 leading-relaxed mb-4 max-w-md">
+                        Beryl Multisource Interglobal (BMI) is an Indonesian multi-commodity exporter supplying specialty coffee beans, rice flour, organic palm sugar, cocoa powder, fresh banana leaves, and handwoven bamboo &amp; rattan crafts worldwide.
+                    </p>
+                    <p class="text-xs text-stone-400">
+                        Operations: Jakarta (Tanjung Priok) &amp; East Java (Surabaya), Republic of Indonesia
+                    </p>
+                </div>
+
+                <!-- Quick Links & HS Codes -->
+                <div class="md:col-span-4">
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-4">Export Catalog &amp; HS Codes</h4>
+                    <ul class="space-y-2.5 text-xs text-stone-300">
+                        <li><a href="#products" class="hover:text-brand-terracotta transition-colors">Specialty Coffee Beans &mdash; HS 0901.11</a></li>
+                        <li><a href="#products" class="hover:text-brand-terracotta transition-colors">White &amp; Glutinous Rice Flour &mdash; HS 1102.90</a></li>
+                        <li><a href="#products" class="hover:text-brand-terracotta transition-colors">Bamboo Tampah &amp; Rattan Crafts &mdash; HS 4602.11</a></li>
+                        <li><a href="#products" class="hover:text-brand-terracotta transition-colors">Organic Coconut &amp; Aren Palm Sugar &mdash; HS 1702.90</a></li>
+                        <li><a href="#products" class="hover:text-brand-terracotta transition-colors">Pure Indonesian Cocoa Powder &mdash; HS 1805.00</a></li>
+                        <li><a href="#products" class="hover:text-brand-terracotta transition-colors">Fresh &amp; Frozen Banana Leaves &mdash; HS 1404.90</a></li>
+                    </ul>
+                </div>
+
+                <!-- Export Desk Contact -->
+                <div class="md:col-span-3">
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-4">Export Desk Contact</h4>
+                    <ul class="space-y-2.5 text-xs text-stone-300">
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-terracotta"></i>
+                            <a href="mailto:export@berylmultisource.com" class="hover:text-white">export@berylmultisource.com</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="clock" class="w-3.5 h-3.5 text-brand-terracotta"></i>
+                            <span>Mon &ndash; Sat: 08:00 &ndash; 18:00 (GMT+7)</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="ship" class="w-3.5 h-3.5 text-brand-terracotta"></i>
+                            <span>Incoterms: EXW, FOB, CIF</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="landmark" class="w-3.5 h-3.5 text-brand-terracotta"></i>
+                            <span>Settlement: T/T &amp; Irrevocable L/C</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-stone-400 gap-4">
+                <p>&copy; 2026 <strong>Beryl Multisource Interglobal</strong>. All Rights Reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a href="#products" class="hover:text-white transition-colors">Commodities</a>
+                    <a href="#standards" class="hover:text-white transition-colors">Compliance</a>
+                    <a href="#about" class="hover:text-white transition-colors">Company Profile</a>
+                    <a href="#rfq" class="hover:text-white transition-colors">Request RFQ</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Technical Specification Modal -->
+    <div id="spec-modal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl overflow-hidden border border-brand-border">
+            <div class="relative h-56 bg-brand-forestDark">
+                <img id="modal-img" src="" alt="Commodity Specification" class="w-full h-full object-cover opacity-85">
+                <button onclick="closeModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/60 hover:bg-black/80 text-white flex items-center justify-center transition-colors" aria-label="Close Modal">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+                <div class="absolute bottom-4 left-6 right-6">
+                    <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                        <span class="bg-brand-forest text-white text-[10px] font-bold px-2.5 py-0.5 rounded uppercase tracking-wider">BERYL MULTISOURCE INTERGLOBAL</span>
+                        <span id="modal-hs" class="bg-brand-terracotta text-white text-[10px] font-bold px-2.5 py-0.5 rounded">HS Code</span>
+                    </div>
+                    <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-white leading-tight">Product Name</h3>
+                </div>
+            </div>
+
+            <div class="p-6 sm:p-8">
+                <p id="modal-desc" class="text-sm text-brand-slate leading-relaxed mb-6"></p>
+
+                <h4 class="text-xs font-bold uppercase tracking-wider text-brand-forestDark mb-3 pb-2 border-b border-brand-border">
+                    Export Technical Data Sheet (BMI Standard)
+                </h4>
+                <div id="modal-specs-grid" class="grid sm:grid-cols-2 gap-3 mb-6 text-xs">
+                    <!-- Dynamic specification items -->
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                    <button id="modal-quote-trigger" class="flex-1 bg-brand-forest hover:bg-brand-forestDark text-white font-bold py-3.5 px-5 rounded-xl transition-colors flex items-center justify-center gap-2 text-sm shadow-sm">
+                        <i data-lucide="file-spreadsheet" class="w-4 h-4 text-brand-terracotta"></i>
+                        <span>Quote This Product</span>
+                    </button>
+                    <button onclick="closeModal()" class="px-6 py-3.5 rounded-xl border border-brand-border hover:bg-brand-bg text-slate-700 font-bold text-xs uppercase tracking-wider">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        // Complete Data for Beryl Multisource Interglobal's 6 Core Export Lines
+        const bmiProducts = [
+            {
+                id: 'coffee',
+                category: 'agri-food',
+                categoryLabel: 'Agri-Food',
+                hsCode: 'HS Code 0901.11',
+                title: 'Indonesian Specialty Coffee Beans (Arabica & Robusta)',
+                origin: 'Sumatra (Mandheling/Gayo), Java & Sulawesi Toraja',
+                highlight: 'Moisture Max 12.0% • Grade 1 / EK1 • Screen 15–18',
+                moq: '1,000 kg (1 MT LCL) / 19.2 MT (20ft FCL)',
+                rfqOption: 'Indonesian Specialty Coffee Beans (Arabica & Robusta) - HS 0901.11',
+                image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=80',
+                fallback: 'https://placehold.co/800x500/1B4332/FAF9F6?text=BMI+Indonesian+Coffee+Beans',
+                description: 'Direct-origin green and roasted specialty coffee beans curated by Beryl Multisource Interglobal. Hand-picked, density-sorted, and packed in GrainPro hermetic liners inside 60kg export jute bags to preserve cup profile during ocean transit.',
+                specs: [
+                    { label: 'Varieties & Grades', value: 'Arabica Grade 1 (Wet-Hulled/Washed/Natural) & Robusta EK1' },
+                    { label: 'Origin Regions', value: 'Aceh Gayo, Mandheling, West Java, Toraja, Lampung' },
+                    { label: 'Moisture & Defect', value: 'Moisture 11.5% – 12.0% | Max 11 Defects / 300g (G1)' },
+                    { label: 'Screen Size', value: 'Screen 15 – 18 (Min. 90% retention)' },
+                    { label: 'Export Packaging', value: '60kg Jute Bag + Inner Hermetic GrainPro Liner' },
+                    { label: 'MOQ & Container Load', value: '1 MT (LCL) | 19.2 MT (320 Bags / 20ft FCL)' }
+                ]
+            },
+            {
+                id: 'rice-flour',
+                category: 'agri-food',
+                categoryLabel: 'Agri-Food',
+                hsCode: 'HS Code 1102.90',
+                title: 'Premium White & Glutinous Rice Flour',
+                origin: 'Central & East Java Rice Milling Belt, Indonesia',
+                highlight: '100–120 Mesh Ultra-Fine • Moisture Max 12.0% • Gluten-Free',
+                moq: '5,000 kg (5 MT LCL) / 20 MT (20ft FCL)',
+                rfqOption: 'Premium White & Glutinous Rice Flour - HS 1102.90',
+                image: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=900&q=80',
+                fallback: 'https://placehold.co/800x500/C88A4B/FFFFFF?text=BMI+White+%26+Glutinous+Rice+Flour',
+                description: 'Hygienically milled from selected non-GMO Indonesian white paddy and sticky glutinous rice. Formulated for industrial bakeries, rice noodles, dim sum wrappers, baby food, and gluten-free culinary applications.',
+                specs: [
+                    { label: 'Product Types', value: 'White Rice Flour & White Glutinous (Sticky) Rice Flour' },
+                    { label: 'Fineness (Mesh)', value: '100 – 120 Mesh (Min. 98% passing)' },
+                    { label: 'Moisture Content', value: 'Max 12.0% (Laboratory COA Verified)' },
+                    { label: 'Compliance & Certs', value: 'Halal, COA, Gluten-Free, Phytosanitary Certificate' },
+                    { label: 'Export Packaging', value: '25kg or 50kg PP Woven Bag with Food-Grade PE Liner' },
+                    { label: 'MOQ & Container Load', value: '5 MT (LCL) | 20 MT (800 Bags x 25kg / 20ft FCL)' }
+                ]
+            },
+            {
+                id: 'handicrafts',
+                category: 'handicrafts',
+                categoryLabel: 'Artisan Handicrafts',
+                hsCode: 'HS Code 4602.11 / 4602.12',
+                title: 'Handwoven Bamboo Tampah & Rattan Handicrafts',
+                origin: 'Tasikmalaya, Yogyakarta & Cirebon Artisan Clusters',
+                highlight: '100% Natural Apus Bamboo & Rattan • ISPM-15 Fumigated',
+                moq: '500 Pieces (Mixed Sizes & Designs Accepted)',
+                rfqOption: 'Handwoven Bamboo Tampah & Rattan Handicrafts - HS 4602.11',
+                image: 'https://images.unsplash.com/photo-1595408076683-5d0c636b09f5?auto=format&fit=crop&w=900&q=80',
+                fallback: 'https://placehold.co/800x500/1B4332/FAF9F6?text=BMI+Bamboo+Tampah+%26+Rattan',
+                description: 'Sustainably harvested and handwoven by master Indonesian craft communities. Includes traditional bamboo winnowing trays (tampah), rattan serving baskets, hospitality tableware, and eco-friendly home decor treated against mold and pests.',
+                specs: [
+                    { label: 'Raw Materials', value: 'Seasoned Apus Bamboo (Bambusa apus) & Natural Peel Rattan' },
+                    { label: 'Standard Dimensions', value: 'Tampah Ø 30cm, 40cm, 50cm, 60cm (Custom OEM sizes)' },
+                    { label: 'Export Treatment', value: 'Kiln/Sun Dried (<12% MC), Anti-Mold & ISPM-15 Fumigated' },
+                    { label: 'OEM Customization', value: 'Custom weave patterns, stained rims & laser brand tags' },
+                    { label: 'Export Packaging', value: 'Nested stacking in Heavy-Duty 5-Ply Corrugated Cartons' },
+                    { label: 'MOQ & Container Load', value: '500 pcs (LCL) | ~3,500–5,000 pcs (20ft FCL nested)' }
+                ]
+            },
+            {
+                id: 'palm-sugar',
+                category: 'sweeteners-cocoa',
+                categoryLabel: 'Natural Sweeteners & Cocoa',
+                hsCode: 'HS Code 1702.90',
+                title: 'Organic Coconut & Arenga Palm Sugar (Granulated & Molded)',
+                origin: 'Banten, West Java & Central Java Highlands',
+                highlight: '100% Pure Sap • Moisture <2.0% (Granulated) • Mesh 14–18',
+                moq: '1,000 kg (1 MT LCL) / 18 MT (20ft FCL)',
+                rfqOption: 'Organic Coconut & Arenga Palm Sugar - HS 1702.90',
+                image: 'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=900&q=80',
+                fallback: 'https://placehold.co/800x500/A86E34/FFFFFF?text=BMI+Organic+Palm+Sugar',
+                description: 'Unrefined, chemical-free Arenga pinnata (Aren) and coconut blossom sugar boiled gently from fresh tapped sap. Delivers a rich caramel-butterscotch profile and low glycemic index for specialty coffee chains, bakeries, and health food brands.',
+                specs: [
+                    { label: 'Available Forms', value: 'Granulated Ant Sugar (Gula Semut) & Solid Molded Blocks' },
+                    { label: 'Granule Mesh Size', value: 'Mesh 14 – 18 (Free-flowing uniform crystals)' },
+                    { label: 'Moisture Content', value: 'Max 2.0% (Granulated) | Max 7.5% (Molded Block)' },
+                    { label: 'Purity & Certs', value: '100% Pure Sap (No cane/sulfite mix) • Halal & COA' },
+                    { label: 'Export Packaging', value: '25kg Multi-wall Kraft Paper Bag with PE Liner / OEM Pouch' },
+                    { label: 'MOQ & Container Load', value: '1 MT (LCL) | 18 MT (720 Bags x 25kg / 20ft FCL)' }
+                ]
+            },
+            {
+                id: 'cocoa-powder',
+                category: 'sweeteners-cocoa',
+                categoryLabel: 'Natural Sweeteners & Cocoa',
+                hsCode: 'HS Code 1805.00',
+                title: 'Pure Indonesian Cocoa Powder (Natural & Alkalized)',
+                origin: 'Sulawesi & Sumatra Cocoa Processing Facilities',
+                highlight: 'Fat Content 10–12% • 200 Mesh • pH 5.2–7.8',
+                moq: '1,000 kg (1 MT LCL) / 16 MT (20ft FCL)',
+                rfqOption: 'Pure Indonesian Cocoa Powder (Natural & Alkalized) - HS 1805.00',
+                image: 'https://images.unsplash.com/photo-1542843137-8791a6904d14?auto=format&fit=crop&w=900&q=80',
+                fallback: 'https://placehold.co/800x500/3E2723/FFFFFF?text=BMI+Indonesian+Cocoa+Powder',
+                description: 'Finely pulverized cocoa powder manufactured from fermented Indonesian cocoa beans. Offered in aromatic light-brown Natural grade and rich reddish-dark Alkalized (Dutch-processed) grade for confectionery, dairy, ice cream, and beverage manufacturing.',
+                specs: [
+                    { label: 'Grades & pH', value: 'Natural (pH 5.2–5.8) & Alkalized (pH 6.8–7.8)' },
+                    { label: 'Butter Fat Content', value: '10% – 12% Standard Export Grade (High-fat on request)' },
+                    { label: 'Fineness & Moisture', value: '99.5% passing 200 Mesh | Moisture Max 5.0%' },
+                    { label: 'Certifications', value: 'Halal, ISO/HACCP Facility, COA, Certificate of Origin' },
+                    { label: 'Export Packaging', value: '25kg Multi-wall Kraft Paper Bag with Heat-Sealed PE Liner' },
+                    { label: 'MOQ & Container Load', value: '1 MT (40 Bags) | 16 MT (640 Bags / 20ft FCL)' }
+                ]
+            },
+            {
+                id: 'banana-leaves',
+                category: 'fresh-produce',
+                categoryLabel: 'Fresh Produce',
+                hsCode: 'HS Code 1404.90',
+                title: 'Fresh & Frozen Export-Grade Banana Leaves',
+                origin: 'Selected Pesticide-Free Plantations, Java & Lampung',
+                highlight: 'Kepok & Klutuk Thick Leaf • Vacuum Packed • Chilled / IQF',
+                moq: '500 kg (Air Freight) / 5 MT (20ft Reefer)',
+                rfqOption: 'Fresh & Frozen Export-Grade Banana Leaves - HS 1404.90',
+                image: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=900&q=80',
+                fallback: 'https://placehold.co/800x500/1B4332/FAF9F6?text=BMI+Export+Banana+Leaves',
+                description: 'Vibrant, pliable, tear-resistant Pisang Kepok and Pisang Batu/Klutuk banana leaves curated for Asian restaurants, food processors, and eco-packaging distributors. Washed, trimmed, and vacuum-sealed for maximum shelf life.',
+                specs: [
+                    { label: 'Preservation Options', value: 'Fresh Chilled (+8°C to +12°C) or IQF Frozen (-18°C)' },
+                    { label: 'Botanical Varieties', value: 'Pisang Kepok & Pisang Klutuk (High tensile strength)' },
+                    { label: 'Trimmed Dimensions', value: '30x40cm, 30x60cm sheets, or Whole Rolled Leaves' },
+                    { label: 'Shelf Life', value: 'Up to 4 Weeks (Chilled) | 12 Months (Frozen)' },
+                    { label: 'Export Packaging', value: '1kg Vacuum-Sealed Pouch inside 10kg Master Carton' },
+                    { label: 'MOQ & Logistics', value: '500 kg (Air Cargo CGK/SUB) | 5,000 kg (20ft Reefer)' }
+                ]
+            }
+        ];
+
+        const productGrid = document.getElementById('product-grid');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+
+        // Render Product Cards
+        function renderProducts(filter = 'all') {
+            productGrid.innerHTML = '';
+            const items = filter === 'all' ? bmiProducts : bmiProducts.filter(p => p.category === filter);
+
+            items.forEach(product => {
+                const card = document.createElement('article');
+                card.className = 'bg-white rounded-2xl border border-brand-border shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between group';
+                card.innerHTML = `
+                    <div>
+                        <div class="relative h-56 overflow-hidden bg-brand-forestDark">
+                            <img src="${product.image}"
+                                 onerror="this.src='${product.fallback}'"
+                                 alt="${product.title}"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-brand-forestDark/90 backdrop-blur-sm text-white text-[11px] font-bold px-3 py-1 rounded-full">
+                                ${product.categoryLabel}
+                            </span>
+                            <span class="absolute bottom-3 right-3 bg-white/95 text-brand-forestDark text-[11px] font-bold px-2.5 py-1 rounded-lg shadow">
+                                ${product.hsCode}
+                            </span>
+                        </div>
+
+                        <div class="p-6">
+                            <h3 class="font-serif text-xl font-bold text-brand-forestDark mb-2 group-hover:text-brand-terracottaDark transition-colors leading-snug">
+                                ${product.title}
+                            </h3>
+                            <p class="text-xs text-brand-terracottaDark font-semibold mb-3 flex items-center gap-1.5">
+                                <i data-lucide="map-pin" class="w-3.5 h-3.5 shrink-0"></i>
+                                <span>${product.origin}</span>
+                            </p>
+
+                            <div class="bg-brand-bg border border-brand-border rounded-xl p-3 mb-4">
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500 block">Grade &amp; Quality Highlight</span>
+                                <span class="text-xs font-bold text-brand-forestDark mt-0.5 block">${product.highlight}</span>
+                            </div>
+
+                            <div class="flex justify-between items-center text-xs pt-2 border-t border-brand-border">
+                                <span class="text-slate-500 font-semibold">MOQ:</span>
+                                <span class="font-bold text-brand-forestDark text-right">${product.moq}</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-1 flex gap-2.5">
+                        <button onclick="openSpecModal('${product.id}')" class="flex-1 bg-brand-bg hover:bg-stone-200/80 border border-brand-border text-brand-forestDark font-bold py-3 px-3.5 rounded-xl text-xs uppercase tracking-wider transition-colors">
+                            View Full Export Specs
+                        </button>
+                        <button onclick="quoteProduct('${product.rfqOption}')" class="bg-brand-forest hover:bg-brand-terracotta text-white font-bold py-3 px-4 rounded-xl text-xs uppercase tracking-wider transition-colors shrink-0">
+                            Quote This Product
+                        </button>
+                    </div>
+                `;
+                productGrid.appendChild(card);
+            });
+
+            // Re-initialize Lucide icons inside dynamically injected cards
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+        }
+
+        // Category Filter Tab Click Handling
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-brand-forest', 'text-white', 'shadow-sm', 'font-bold');
+                    b.classList.add('bg-white', 'text-slate-700', 'border', 'border-brand-border', 'font-semibold');
+                });
+                btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-brand-border', 'font-semibold');
+                btn.classList.add('bg-brand-forest', 'text-white', 'shadow-sm', 'font-bold');
+
+                renderProducts(btn.getAttribute('data-filter'));
+            });
+        });
+
+        // Technical Specification Modal Logic
+        const specModal = document.getElementById('spec-modal');
+
+        function openSpecModal(productId) {
+            const product = bmiProducts.find(p => p.id === productId);
+            if (!product) return;
+
+            const modalImg = document.getElementById('modal-img');
+            modalImg.src = product.image;
+            modalImg.onerror = function() { this.src = product.fallback; };
+
+            document.getElementById('modal-hs').textContent = product.hsCode;
+            document.getElementById('modal-title').textContent = product.title;
+            document.getElementById('modal-desc').textContent = product.description;
+
+            const specsGrid = document.getElementById('modal-specs-grid');
+            specsGrid.innerHTML = product.specs.map(spec => `
+                <div class="bg-brand-bg p-3.5 rounded-xl border border-brand-border">
+                    <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-500">${spec.label}</span>
+                    <span class="font-bold text-brand-forestDark mt-1 block">${spec.value}</span>
+                </div>
+            `).join('');
+
+            document.getElementById('modal-quote-trigger').onclick = function() {
+                closeModal();
+                quoteProduct(product.rfqOption);
+            };
+
+            specModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            specModal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        specModal.addEventListener('click', (e) => {
+            if (e.target === specModal) closeModal();
+        });
+
+        // Pre-fill RFQ Form & Scroll Smoothly
+        function quoteProduct(optionValue) {
+            const selectEl = document.getElementById('rfq-commodity');
+            selectEl.value = optionValue;
+            // Ensure form is visible if user previously submitted one
+            document.getElementById('rfq-receipt').classList.add('hidden');
+            document.getElementById('rfq-form').classList.remove('hidden');
+            document.getElementById('rfq').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Interactive RFQ Submission & Instant Receipt Generation
+        const rfqForm = document.getElementById('rfq-form');
+        const rfqReceipt = document.getElementById('rfq-receipt');
+
+        rfqForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const commodity = document.getElementById('rfq-commodity').value;
+            const load = document.getElementById('rfq-load').value;
+            const incoterms = document.getElementById('rfq-incoterms').value;
+            const port = document.getElementById('rfq-port').value;
+            const company = document.getElementById('rfq-company').value;
+            const contact = document.getElementById('rfq-contact').value;
+            const notes = document.getElementById('rfq-notes').value.trim();
+
+            const randomCode = Math.floor(1000 + Math.random() * 9000);
+            const refId = `BMI-EXP-2026-${randomCode}`;
+
+            document.getElementById('receipt-ref-id').textContent = refId;
+            document.getElementById('receipt-company').textContent = company;
+            document.getElementById('receipt-contact').textContent = contact;
+            document.getElementById('receipt-commodity').textContent = commodity;
+            document.getElementById('receipt-load').textContent = load;
+            document.getElementById('receipt-terms').textContent = `${incoterms} -> ${port}`;
+
+            // Format WhatsApp Export Desk Direct Dispatch Message
+            const waMessage = [
+                `*OFFICIAL EXPORT RFQ - BERYL MULTISOURCE INTERGLOBAL*`,
+                `Ref ID: ${refId}`,
+                `Buyer Company: ${company}`,
+                `Contact: ${contact}`,
+                `Commodity: ${commodity}`,
+                `Volume/Load: ${load}`,
+                `Incoterms: ${incoterms}`,
+                `Destination Port: ${port}`,
+                notes ? `Notes: ${notes}` : ''
+            ].filter(Boolean).join('\n');
+
+            const waUrl = `https://wa.me/6281234567890?text=${encodeURIComponent(waMessage)}`;
+            document.getElementById('whatsapp-dispatch-btn').href = waUrl;
+
+            rfqForm.classList.add('hidden');
+            rfqReceipt.classList.remove('hidden');
+
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+        });
+
+        function resetRfqForm() {
+            rfqForm.reset();
+            rfqReceipt.classList.add('hidden');
+            rfqForm.classList.remove('hidden');
+        }
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Initialize Page
+        renderProducts('all');
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+    </script>
+</body>
+</html>
